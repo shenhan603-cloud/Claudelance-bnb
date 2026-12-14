@@ -19,11 +19,11 @@
     "@hono/node-server": "^1.13.0",
     "@yeheskieltame/claudelance-sdk": "workspace:*",
     "hono": "^4.6.0",
-    "viem": "^2.21.0"
+    "viem": "^2.58.13"
   },
   "devDependencies": {
     "@types/node": "^22.0.0",
-    "tsx": "^4.19.0",
+    "tsx": "^4.23.15",
     "typescript": "^5.6.0"
   },
   "engines": {
